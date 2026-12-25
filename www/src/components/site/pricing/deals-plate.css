@@ -1,0 +1,129 @@
+/* The deals, on an enamel plate with a screw in each corner. It has a section
+   of its own. */
+.ah .bl-plate {
+	position: relative;
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) auto auto;
+	align-items: center;
+	gap: 28px 56px;
+	margin-block: var(--sheet);
+	padding: 34px 48px;
+	border: 1.5px solid var(--foreground);
+	border-radius: 4px;
+	background: var(--card-paper);
+}
+.ah .bl-plate::before {
+	content: "";
+	position: absolute;
+	inset: 6px;
+	border: 1px solid color-mix(in srgb, var(--foreground) 30%, transparent);
+	border-radius: 2px;
+	pointer-events: none;
+}
+.ah .bl-plate > i {
+	position: absolute;
+	box-sizing: border-box;
+	width: 11px;
+	height: 11px;
+	border: 1.3px solid var(--foreground);
+	border-radius: 50%;
+	background:
+		linear-gradient(var(--foreground), var(--foreground)) center / 7px 1.3px
+		no-repeat,
+		var(--background);
+}
+.ah .bl-plate > i[data-corner^="t"] {
+	top: 14px;
+}
+.ah .bl-plate > i[data-corner^="b"] {
+	bottom: 14px;
+}
+.ah .bl-plate > i[data-corner$="l"] {
+	left: 14px;
+	transform: rotate(-32deg);
+}
+.ah .bl-plate > i[data-corner$="r"] {
+	right: 14px;
+	transform: rotate(24deg);
+}
+.ah .bl-plate h2 {
+	font-size: var(--t3);
+	line-height: 1.12;
+	letter-spacing: -0.035em;
+	text-wrap: balance;
+}
+.ah .ah-edition .bl-plate p {
+	max-width: 40ch;
+	margin: 10px 0 0;
+	font-size: var(--t6);
+	line-height: 1.5;
+}
+.ah .bl-plate dl {
+	display: flex;
+	gap: 36px;
+	margin: 0;
+}
+.ah .bl-plate dl > div + div {
+	padding-left: 36px;
+	border-left: 1px solid var(--line);
+}
+.ah .bl-plate dt {
+	display: flex;
+	align-items: center;
+	gap: 9px;
+	min-height: 26px;
+	font-size: var(--t7);
+	font-weight: 600;
+	color: var(--pen);
+}
+.ah .bl-plate dt svg {
+	flex: none;
+	height: 26px;
+}
+.ah .bl-plate dd {
+	margin: 6px 0 0;
+	font-size: var(--t4);
+	font-weight: 600;
+	letter-spacing: -0.03em;
+	white-space: nowrap;
+}
+.ah .bl-plate nav {
+	display: grid;
+	justify-items: center;
+	gap: 14px;
+}
+.ah .bl-plate nav .as-link {
+	margin: 0;
+	font-size: var(--t7);
+}
+@media (max-width: 1100px) {
+	.ah .bl-plate {
+		grid-template-columns: minmax(0, 1fr) auto;
+	}
+	.ah .bl-plate nav {
+		grid-column: 1 / -1;
+		grid-auto-flow: column;
+		justify-content: start;
+		align-items: center;
+		gap: 24px;
+	}
+}
+@media (max-width: 760px) {
+	.ah .bl-plate {
+		grid-template-columns: minmax(0, 1fr);
+		gap: 22px;
+		margin-top: 32px;
+		padding: 36px 28px 32px;
+	}
+	.ah .bl-plate dl {
+		gap: 22px;
+	}
+	.ah .bl-plate dl > div + div {
+		padding-left: 22px;
+	}
+	.ah .bl-plate nav {
+		grid-auto-flow: row;
+		justify-items: start;
+		gap: 16px;
+	}
+}

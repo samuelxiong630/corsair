@@ -1,0 +1,299 @@
+/* The end of every page is one full view: rails from the apps, through the one
+   URL, to the agents; then the links and the name. */
+.ah .as-finale {
+	border-top: 1px solid var(--line);
+}
+.ah .as-finale.fr {
+	display: grid;
+	min-height: calc(100svh - var(--bar));
+	border-top: 0;
+}
+.ah .as-end {
+	position: relative;
+	overflow: clip;
+	border-top: 1px solid var(--line);
+	background: color-mix(in srgb, var(--secondary) 58%, transparent);
+}
+.ah .rails {
+	--rail-hot: var(--primary);
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	color: var(--foreground);
+	pointer-events: none;
+}
+.ah .as-ends {
+	position: absolute;
+	inset: 0;
+	pointer-events: none;
+}
+.ah .as-ends i {
+	position: absolute;
+	display: grid;
+	place-items: center;
+	width: 46px;
+	height: 46px;
+	margin-top: -23px;
+	border: 1.4px solid var(--foreground);
+	border-radius: 50%;
+	background: #fff;
+}
+.ah .as-ends i[data-side="app"] {
+	left: 5%;
+}
+.ah .as-ends i[data-side="agent"] {
+	right: 5%;
+}
+.ah .as-ends i:nth-of-type(even)[data-side="app"] {
+	left: 11%;
+}
+.ah .as-ends i:nth-of-type(even)[data-side="agent"] {
+	right: 11%;
+}
+.ah .as-ends img {
+	width: 24px;
+	height: 24px;
+	object-fit: contain;
+}
+.ah .as-close {
+	position: relative;
+	display: grid;
+	justify-items: center;
+	align-content: center;
+	gap: 16px;
+	height: 100%;
+	min-height: 380px;
+	padding-block: 48px;
+	text-align: center;
+	pointer-events: none;
+}
+.ah .as-close > * {
+	pointer-events: auto;
+}
+.ah .as-close h2 {
+	margin-bottom: 30px;
+	font-size: clamp(2.6rem, 5vw, 4.5rem);
+	line-height: 1.02;
+	letter-spacing: -0.05em;
+}
+.ah .as-close > div {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: center;
+	max-width: 100%;
+}
+.ah .as-close :is(.as-field, .as-start) {
+	height: 46px;
+	margin: 0;
+}
+.ah .as-close .as-field {
+	gap: 14px;
+	padding: 14px 20px;
+	border: 1px solid var(--line);
+	background: var(--background);
+	font-size: 14px;
+	color: var(--foreground);
+}
+.ah .as-close p {
+	max-width: none;
+	margin: 26px 0 0;
+	font-size: 15px;
+	color: var(--dim);
+}
+
+.ah footer {
+	font-size: 15px;
+}
+.ah footer strong {
+	margin-bottom: 8px;
+	font-size: 16px;
+	letter-spacing: -0.015em;
+	color: var(--foreground);
+}
+.ah .as-foot {
+	display: grid;
+	grid-template-columns: 1fr 3fr;
+	gap: 5%;
+}
+.ah .as-foot a:hover {
+	color: var(--primary);
+}
+.ah .as-foot nav,
+.ah .as-foot-brand {
+	padding-block: 34px 26px;
+}
+.ah .as-foot-brand p {
+	margin: 18px 0;
+	font-size: 15px;
+}
+.ah .as-foot-brand p a {
+	text-decoration: underline;
+	text-underline-offset: 3px;
+}
+.ah .as-social {
+	display: flex;
+	align-items: center;
+	gap: 18px;
+}
+/* The deals, on a small plate you find on every page. */
+.ah .as-foot-deal {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	width: max-content;
+	max-width: 100%;
+	margin-top: 22px;
+	padding: 10px 16px 10px 11px;
+	border: 1.5px solid var(--foreground);
+	border-radius: 4px;
+	background: var(--card-paper);
+	font-size: var(--t8);
+}
+.ah .as-foot-deal:hover {
+	border-color: var(--pen);
+}
+.ah .as-foot-deal svg {
+	flex: none;
+	height: 34px;
+}
+.ah .as-foot-deal span {
+	line-height: 1.45;
+}
+.ah .as-foot-deal strong {
+	display: block;
+	font-size: var(--t7);
+}
+/* The lists of links hang from a line, each link on its own branch. */
+.ah .as-foot nav {
+	display: grid;
+	grid-template-columns: repeat(4, 1fr);
+	align-items: start;
+	gap: 32px;
+	font-size: var(--t7);
+}
+.ah .as-foot nav div {
+	position: relative;
+	display: grid;
+	align-content: start;
+	gap: 7px 28px;
+	padding-left: 18px;
+	color: var(--dim);
+}
+.ah .as-foot nav div::before {
+	content: "";
+	position: absolute;
+	top: 0.7em;
+	bottom: 0.7em;
+	left: 0;
+	border-left: 1px solid var(--line);
+}
+.ah .as-foot nav :is(a, strong) {
+	position: relative;
+}
+.ah .as-foot nav :is(a, strong)::before {
+	content: "";
+	position: absolute;
+	top: 0.7em;
+	left: -18px;
+	width: 10px;
+	border-top: 1px solid var(--line);
+}
+.ah .as-foot nav :is(a:hover, strong)::before {
+	border-color: var(--pen);
+}
+.ah .as-legal {
+	display: flex;
+	align-items: center;
+	gap: 24px;
+	padding: 14px 0;
+	border-top: 1px solid var(--line);
+	font-size: var(--t7);
+	color: var(--dim);
+}
+.ah .as-legal span {
+	margin-right: auto;
+}
+.ah .as-lettering {
+	display: block;
+	overflow: hidden;
+	height: auto;
+	margin-top: 14px;
+}
+.ah .as-lettering :is(.as-word, .as-word-shape) {
+	font:
+		400 100px var(--font-sign),
+		"Michroma",
+		sans-serif;
+	letter-spacing: 0;
+	text-transform: none;
+}
+.ah .as-lettering .as-word {
+	fill: none;
+	stroke: var(--pen);
+	stroke-width: 1.2;
+	vector-effect: non-scaling-stroke;
+}
+.ah .as-lettering :is(tspan, rect) {
+	fill: var(--primary);
+	stroke: none;
+}
+@media (min-width: 1001px) {
+	/* The longest list takes two columns, so every list has the same height. */
+	.ah .as-foot nav {
+		grid-template-columns: 1.9fr 1.1fr 1fr 1.1fr;
+	}
+	.ah .as-foot nav div:first-child {
+		grid-template-columns: 1fr 1fr;
+	}
+	.ah .as-foot nav div:first-child strong {
+		grid-column: 1 / -1;
+	}
+	.ah .as-foot nav div:first-child a:nth-of-type(even)::before {
+		display: none;
+	}
+}
+@media (max-width: 1100px) {
+	.ah .as-foot {
+		display: block;
+	}
+}
+@media (max-width: 820px) {
+	.ah .as-close {
+		min-height: 340px;
+		padding-block: 28px;
+	}
+	.ah .as-close p {
+		max-width: 26ch;
+	}
+	.ah .as-ends i {
+		display: none;
+	}
+}
+@media (max-width: 760px) {
+	.ah .as-close > div {
+		gap: 10px;
+		margin: 20px auto;
+	}
+	.ah .as-close .as-field {
+		font-size: 12px;
+	}
+	.ah .as-foot-brand {
+		padding-block: 26px 6px;
+	}
+	.ah .as-foot-brand p {
+		margin: 10px 0 14px;
+	}
+	.ah .as-foot nav {
+		grid-template-columns: 1fr 1fr;
+		gap: 24px 20px;
+		padding-block: 20px 24px;
+	}
+	.ah .as-foot nav div {
+		gap: 6px;
+	}
+	.ah .as-legal {
+		gap: 14px;
+	}
+}
