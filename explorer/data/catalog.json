@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T13:28:16.421Z",
+  "generatedAt": "2026-12-25T14:22:13.971Z",
   "corsairVersion": "0.2.200",
   "catalogVersion": 2,
   "categories": [
@@ -21045,7 +21045,7 @@
         "api_key",
         "oauth_2"
       ],
-      "recommendedAuth": "api_key",
+      "recommendedAuth": "managed",
       "counts": {
         "api": 14,
         "webhooks": 9,
